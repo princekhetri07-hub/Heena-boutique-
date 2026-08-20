@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heena Boutique</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#fff9f6;color:#2b2020;line-height:1.6}
+header{position:sticky;top:0;background:#fff9f6ee;backdrop-filter:blur(8px);border-bottom:1px solid #eadbd5;z-index:5}
+nav{max-width:1050px;margin:auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center}.logo{font-size:24px;font-weight:800}nav a{color:#2b2020;text-decoration:none;margin-left:14px;font-size:14px}
+section{max-width:1050px;margin:auto;padding:55px 20px}.hero{text-align:center;padding:80px 20px}.badge{display:inline-block;background:#f1e0da;padding:7px 14px;border-radius:30px;font-size:13px}.hero h1{font-size:clamp(42px,8vw,72px);margin:18px 0 10px}.hero p{max-width:650px;margin:0 auto 25px;color:#6e6060}
+.btn,button{display:inline-block;padding:13px 21px;border-radius:28px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}.primary,button{background:#2b2020;color:#fff}.secondary{border:1px solid #2b2020;color:#2b2020;margin-left:6px}
+.title{text-align:center;margin-bottom:28px}.title h2{font-size:32px;margin-bottom:5px}.title p{color:#746666}
+.grid,.measuregrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.card,.measure,.form{background:#fff;border:1px solid #eadbd5;border-radius:18px;padding:22px;box-shadow:0 8px 25px #3b24240a}.icon{font-size:30px}.card p,.measure span{color:#746666;font-size:14px}
+.measurewrap{background:#f4e7e2;border-radius:25px;padding:25px}.measure strong{display:block}
+.form{max-width:700px;margin:auto}label{display:block;font-weight:bold;margin:13px 0 5px}input,textarea{width:100%;padding:12px;border:1px solid #d9c7c0;border-radius:11px;font:inherit}.measure-input{margin-top:10px;background:#fffdfc}textarea{min-height:105px}button{width:100%;margin-top:17px;font-size:16px}.note{text-align:center;color:#746666;font-size:12px;margin-top:8px}
+footer{text-align:center;padding:35px 20px;border-top:1px solid #eadbd5;color:#746666}
+@media(max-width:600px){nav a{font-size:12px;margin-left:7px}.hero{padding:60px 18px}section{padding:42px 16px}}
+</style>
+</head>
+<body>
+<header><nav><div class="logo">Heena Boutique</div><div><a href="#services">Services</a><a href="#measurements">Measurements</a><a href="#order">Order</a></div></nav></header>
+
+<section class="hero">
+<div class="badge">Custom Stitching • Measurements • Personalised Designs</div>
+<h1>Heena Boutique</h1>
+<p>Apni pasand ka design, apni measurements aur apne style ke according customised stitching ke liye order karein.</p>
+<a class="btn primary" href="#order">Place Your Order</a>
+<a class="btn secondary" href="https://wa.me/917878845771" target="_blank">WhatsApp Us</a>
+</section>
+
+<section id="services">
+<div class="title"><h2>Our Services</h2><p>Customer apni required service/order khud form mein likh sakta hai.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">👗</div><h3>Custom Stitching</h3><p>Apne design aur requirement ke according customised stitching.</p></div>
+<div class="card"><div class="icon">✂️</div><h3>Boutique Stitching</h3><p>Apni required stitching service order form mein mention karein.</p></div>
+<div class="card"><div class="icon">📏</div><h3>Measurement Based Stitching</h3><p>English aur Hindi measurement guide ke saath measurements submit karein.</p></div>
+<div class="card"><div class="icon">✨</div><h3>Design Customisation</h3><p>Neck, sleeves, length aur design ki special requirements likhein.</p></div>
+</div>
+</section>
+
+<section id="measurements">
+<div class="title"><h2>Body Measurements</h2><p>Body Measurement Guide — English + हिंदी</p></div>
+<div class="measurewrap"><div class="measuregrid">
+<div class="measure"><strong>Bust / बस्ट</strong><span>छाती का नाप</span><input class="measure-input" placeholder="Enter measurement"></div>
+<div class="measure"><strong>Waist / कमर</strong><span>कमर का नाप</span><input class="measure-input" placeholder="Enter measurement"></div>
+<div class="measure"><strong>Shoulder / कंधा</strong><span>कंधे की चौड़ाई</span><input class="measure-input" placeholder="Enter measurement"></div>
+<div class="measure"><strong>Armhole / आर्महोल</strong><span>आर्महोल का घेरा</span><input class="measure-input" placeholder="Enter measurement"></div>
+<div class="measure"><strong>Sleeve Length / आस्तीन लंबाई</strong><span>आस्तीन की लंबाई</span><input class="measure-input" placeholder="Enter measurement"></div>
+<div class="measure"><strong>Bicep / बाजू का घेरा</strong><span>बाजू का घेरा</span><input class="measure-input" placeholder="Enter measurement"></div>
+<div class="measure"><strong>Blouse Length / ब्लाउज़ लंबाई</strong><span>मनचाही ब्लाउज़ लंबाई</span><input class="measure-input" placeholder="Enter measurement"></div>
+<div class="measure"><strong>Front Neck / फ्रंट नेक</strong><span>फ्रंट नेक की गहराई</span><input class="measure-input" placeholder="Enter measurement"></div>
+<div class="measure"><strong>Back Neck / बैक नेक</strong><span>बैक नेक की गहराई</span><input class="measure-input" placeholder="Enter measurement"></div>
+<div class="measure"><strong>Hip / हिप</strong><span>हिप का नाप</span><input class="measure-input" placeholder="Enter measurement"></div>
+<div class="measure"><strong>Full Length / पूरी लंबाई</strong><span>मनचाही पूरी लंबाई</span><input class="measure-input" placeholder="Enter measurement"></div>
+</div></div>
+</section>
+
+<section id="order">
+<div class="title"><h2>Place Your Order</h2><p>Service aur requirements khud likhein. Submit karne par WhatsApp open hoga.</p></div>
+<div class="form">
+<form id="orderForm">
+<label>Your Name / आपका नाम</label><input id="name" required placeholder="अपना नाम लिखें">
+<label>Mobile Number / मोबाइल नंबर</label><input id="phone" type="tel" required placeholder="मोबाइल नंबर">
+<label>Service / सेवा</label><input id="service" required placeholder="जैसे: Blouse stitching">
+<label>Order Details / ऑर्डर की जानकारी</label><textarea id="details" required placeholder="Design, neck, sleeves, length या कोई भी requirement लिखें..."></textarea>
+<button type="submit">Send Order on WhatsApp</button>
+<div class="note">Order details सीधे Heena Boutique के WhatsApp पर भेजे जाएंगे.</div>
+</form>
+</div>
+</section>
+
+<footer><strong>Heena Boutique</strong><br>Custom Stitching & Boutique Services<br>WhatsApp: 7878845771</footer>
+
+<script>
+document.getElementById("orderForm").addEventListener("submit",function(e){
+e.preventDefault();
+const n=document.getElementById("name").value,p=document.getElementById("phone").value,s=document.getElementById("service").value,d=document.getElementById("details").value,m=document.getElementById("measure").value;
+const msg="*New Order - Heena Boutique*\n\n*Name:* "+n+"\n*Customer Mobile:* "+p+"\n*Service:* "+s+"\n*Order Details:* "+d+"\n*Measurements:* "+(m||"Not provided");
+window.open("https://wa.me/917878845771?text="+encodeURIComponent(msg),"_blank");
+});
+</script>
+</body></html>
